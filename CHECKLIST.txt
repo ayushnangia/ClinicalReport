@@ -1,0 +1,105 @@
+╔══════════════════════════════════════════════════════════╗
+║     CLINICAL REPORT ANALYZER - PRE-FLIGHT CHECKLIST      ║
+╚══════════════════════════════════════════════════════════╝
+
+Before you start, make sure you have:
+
+STEP 1: PYTHON INSTALLATION
+═══════════════════════════════════════════════════════════
+□ Python 3.9 or 3.10 installed
+□ "Add Python to PATH" was checked during installation
+
+✓ How to check:
+  1. Press Windows Key + R
+  2. Type: cmd
+  3. Press Enter
+  4. Type: python --version
+  5. You should see: Python 3.9.x or Python 3.10.x
+
+═══════════════════════════════════════════════════════════
+
+STEP 2: MODEL FILE (MOST IMPORTANT!)
+═══════════════════════════════════════════════════════════
+□ Downloaded tf_model.h5 from Google Drive
+□ File size is about 1.3 GB
+□ Placed in the "models" folder
+
+✓ Download link:
+  https://drive.google.com/file/d/1FzQteAgbYFHAwPO7Xtd51AJ-hL94X5Xe/view?usp=sharing
+
+✓ Correct location:
+  ClinicalReport\models\tf_model.h5
+
+✓ How to verify:
+  Open File Explorer → Go to models folder
+  You should see:
+    - config.json
+    - tf_model.h5 (1.3 GB) ← This one!
+    - tokenizer_config.json
+    - vocab.txt
+
+═══════════════════════════════════════════════════════════
+
+STEP 3: PROJECT FILES
+═══════════════════════════════════════════════════════════
+□ Extracted the project ZIP file
+□ Can see these files in the folder:
+  - SETUP.bat
+  - START.bat
+  - requirements.txt
+  - Clinical Report Analyzer.ipynb
+
+═══════════════════════════════════════════════════════════
+
+STEP 4: FIRST-TIME SETUP
+═══════════════════════════════════════════════════════════
+□ Double-clicked SETUP.bat
+□ Setup completed without errors
+□ Saw "Setup Complete!" message
+□ "venv" folder was created
+
+═══════════════════════════════════════════════════════════
+
+🎯 READY TO RUN!
+═══════════════════════════════════════════════════════════
+
+If you checked all boxes above:
+  ✅ You're ready!
+  ✅ Double-click START.bat
+  ✅ Have fun analyzing medical reports!
+
+═══════════════════════════════════════════════════════════
+
+❌ IF SOMETHING IS MISSING:
+═══════════════════════════════════════════════════════════
+
+Missing Python?
+  → Install from python.org/downloads
+  → Check "Add Python to PATH"
+
+Missing model file?
+  → This is REQUIRED - project won't work without it
+  → Download from the Google Drive link above
+  → Put it in the models folder
+
+SETUP.bat failed?
+  → Read the error message
+  → Check if Python is installed correctly
+  → Run SETUP.bat again
+
+═══════════════════════════════════════════════════════════
+
+🆘 STILL NEED HELP?
+═══════════════════════════════════════════════════════════
+
+1. Read README_WINDOWS.md (detailed guide)
+2. Check QUICKSTART.txt (quick reference)
+3. Make sure model file is downloaded!
+4. Make sure Python is installed with PATH
+
+═══════════════════════════════════════════════════════════
+
+Remember: The model file is HUGE (1.3 GB) and takes time
+to download. Be patient! ☕
+
+Good luck! 🚀

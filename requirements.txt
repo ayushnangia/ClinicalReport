@@ -1,0 +1,11 @@
+nltk
+bioc
+pandas
+numpy
+matplotlib
+tensorflow
+tf-keras
+transformers
+pathlib2
+scikit-learn
+PyStanfordDependencies

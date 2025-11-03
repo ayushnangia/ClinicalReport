@@ -1,0 +1,96 @@
+╔════════════════════════════════════════════════════════════════╗
+║          CLINICAL REPORT ANALYZER - QUICK START GUIDE          ║
+╚════════════════════════════════════════════════════════════════╝
+
+📋 FIRST TIME SETUP (Do this once):
+
+1. ✅ Install Python 3.9 or 3.10
+   → Go to python.org/downloads
+   → Check "Add Python to PATH" during install!
+
+2. ✅ Download model file (REQUIRED!)
+   → Link: https://drive.google.com/file/d/1FzQteAgbYFHAwPO7Xtd51AJ-hL94X5Xe/view?usp=sharing
+   → Save tf_model.h5 to the "models" folder
+   → Size: 1.3 GB (be patient!)
+
+3. ✅ Run SETUP.bat
+   → Double-click SETUP.bat
+   → Wait 10-15 minutes
+   → Don't close the window!
+
+═══════════════════════════════════════════════════════════════
+
+🚀 EVERY TIME YOU WANT TO RUN IT:
+
+1. Double-click START.bat
+2. Browser opens automatically
+3. Click "Clinical Report Analyzer.ipynb"
+4. Run the cells!
+
+═══════════════════════════════════════════════════════════════
+
+▶️ HOW TO RUN THE NOTEBOOK:
+
+Method 1 - Run Everything:
+  • Click "Kernel" → "Restart & Run All"
+  • Wait 5-10 minutes
+  • Done!
+
+Method 2 - Run Step by Step:
+  • Click first code block
+  • Press Shift + Enter
+  • Repeat for each block
+
+═══════════════════════════════════════════════════════════════
+
+⚠️ TROUBLESHOOTING:
+
+"Python not recognized"
+  → Reinstall Python with "Add to PATH" checked
+
+"Module not found"
+  → Run SETUP.bat again
+
+"Model file error"
+  → Download tf_model.h5 and put in models folder
+
+Notebook stuck?
+  → Be patient! Some cells take 2-5 minutes
+  → Look for [*] = still running
+  → Look for [1] = finished
+
+═══════════════════════════════════════════════════════════════
+
+🛑 HOW TO STOP:
+
+1. Close browser
+2. Go to black window (Command Prompt)
+3. Press Ctrl + C
+4. Type "y" and press Enter
+
+═══════════════════════════════════════════════════════════════
+
+📁 FOLDER STRUCTURE:
+
+ClinicalReport/
+  ├── SETUP.bat          ← Run this FIRST (once)
+  ├── START.bat          ← Run this to start
+  ├── models/
+  │   └── tf_model.h5   ← Download this!
+  └── Clinical Report Analyzer.ipynb  ← Main file
+
+═══════════════════════════════════════════════════════════════
+
+💡 REMEMBER:
+
+✓ Download model file FIRST (it's big!)
+✓ Run SETUP.bat only once
+✓ Use START.bat every time
+✓ Be patient - AI takes time to load!
+✓ Keep Command Prompt open while running
+
+═══════════════════════════════════════════════════════════════
+
+Need more help? Check README_WINDOWS.md for detailed guide!
+
+Good luck! You've got this! 💪✨
